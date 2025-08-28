@@ -1,0 +1,23 @@
+/* src/App.css */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Use 100% of the viewport height */
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden; /* Prevents the whole page from having a scrollbar */
+  background-color: #f0f2f5;
+}
+
+.app-header {
+  padding: 40px 40px 20px 40px;
+  flex-shrink: 0; /* Prevents the header from shrinking when content grows */
+  text-align: center;
+}
+
+/* This is the area where the UserGallery will live */
+.content-area {
+  flex-grow: 1; /* Makes this container take all available vertical space */
+  padding: 0 40px 40px 40px;
+  overflow: hidden; /* Important for containing the child's height */
+}

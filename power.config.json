@@ -1,0 +1,31 @@
+{
+  "appId": "",
+  "appDisplayName": "AI_Powered_Skills_Users_APP",
+  "description": null,
+  "environmentId": "841521e0-0fcc-ef08-870d-cfb3a8f88d5c",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {
+    "65a5a407-b21b-4256-9813-c9413b976ce6": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+      "displayName": "SharePoint",
+      "dataSources": [
+        "utilisateurs"
+      ],
+      "authenticationType": null,
+      "sharedConnectionId": null,
+      "dataSets": {
+        "https%253A%252F%252Fw0k3b.sharepoint.com": {
+          "dataSources": {
+            "utilisateurs": {
+              "tableName": "ef6c77b0-7383-48e3-9ce0-e4a13ebc89bc"
+            }
+          }
+        }
+      }
+    }
+  },
+  "databaseReferences": {}
+}
